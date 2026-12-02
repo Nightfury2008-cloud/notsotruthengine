@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+ <rect width="900" height="520" fill="#101820"/><text x="450" y="42" fill="#e6edf3" font-size="24" text-anchor="middle" font-family="sans-serif">Chemical Truth Engine · ESP32 Pin Reference</text>
+ <rect x="340" y="85" width="220" height="385" rx="18" fill="#176b55" stroke="#7dd3b0" stroke-width="3"/><text x="450" y="120" fill="white" font-size="22" text-anchor="middle" font-family="sans-serif">ESP32 DevKit V1</text>
+ <g font-family="sans-serif" font-size="16" fill="#e6edf3"><text x="365" y="170">GPIO34</text><text x="365" y="220">GPIO35</text><text x="365" y="270">GPIO18</text><text x="365" y="320">3V3</text><text x="365" y="370">GND</text><text x="365" y="420">USB</text></g>
+ <g stroke="#80bfff" stroke-width="3" fill="none"><path d="M340 165 H230"/><path d="M340 215 H230"/><path d="M560 265 H670"/><path d="M560 315 H670"/><path d="M560 365 H670"/><path d="M450 470 V495"/></g>
+ <g font-family="sans-serif" font-size="16" fill="#e6edf3"><text x="45" y="160">pH transmitter OUT</text><text x="45" y="185" fill="#fbbf24">condition/protect; verify range</text><text x="45" y="210">EC transmitter OUT</text><text x="45" y="235" fill="#fbbf24">condition/protect; verify range</text><text x="680" y="260">DS18B20 DATA</text><text x="680" y="285">4.7kΩ pull-up to 3V3</text><text x="680" y="315">DS18B20 VCC</text><text x="680" y="365">Common GND*</text><text x="450" y="515" text-anchor="middle">USB serial → computer · 115200 baud</text></g>
+ <text x="20" y="495" fill="#fbbf24" font-family="sans-serif" font-size="13">* Common reference only for non-isolated analog outputs. Never connect unknown 5V analog outputs directly.</text>
+</svg>

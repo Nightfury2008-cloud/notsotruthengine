@@ -1,0 +1,5 @@
+[
+  {"name":"Acid-base example (illustrative)","expected":{"ph":7.0,"ec":1000.0,"temperature":25.0},"tolerances":{"ph":0.5,"ec":100.0,"temperature":1.0},"units":{"ph":"pH","ec":"µS/cm","temperature":"°C"},"note":"Illustrative editable values only; not a scientifically validated protocol."},
+  {"name":"Neutralization example (illustrative)","expected":{"ph":7.0,"ec":1000.0,"temperature":25.0},"tolerances":{"ph":0.5,"ec":100.0,"temperature":1.0},"units":{"ph":"pH","ec":"µS/cm","temperature":"°C"},"note":"Illustrative editable values only; determine targets for the actual chemistry."},
+  {"name":"Custom","expected":{"ph":null,"ec":null,"temperature":null},"tolerances":{"ph":null,"ec":null,"temperature":null},"units":{"ph":"pH","ec":"µS/cm","temperature":"°C"}}
+]

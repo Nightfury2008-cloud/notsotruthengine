@@ -1,0 +1,9 @@
+export function ChemicalVessel(){
+  return <div className="vessel-illustration"><svg viewBox="0 0 170 145" role="img" aria-label="Illustrative laboratory vessel with pH, conductivity, and temperature probes; not a measured liquid level">
+    <defs><linearGradient id="vessel-glass" x1="0" x2="1"><stop stopColor="#8fc9d1" stopOpacity=".04"/><stop offset=".5" stopColor="#b5e9ed" stopOpacity=".15"/><stop offset="1" stopColor="#8fc9d1" stopOpacity=".04"/></linearGradient><linearGradient id="vessel-liquid" x1="0" x2="0" y1="0" y2="1"><stop stopColor="#62d9cb" stopOpacity=".22"/><stop offset="1" stopColor="#3b8a9a" stopOpacity=".1"/></linearGradient><clipPath id="vessel-clip"><path d="M45 30 L48 118 Q50 128 61 130 L111 130 Q122 128 124 118 L127 30 Z"/></clipPath></defs>
+    <path d="M43 26 H129 M47 31 L50 117 Q51 128 62 130 H110 Q121 128 123 117 L127 31" fill="url(#vessel-glass)" stroke="#8bb0b9" strokeOpacity=".55" strokeWidth="2"/>
+    <g clipPath="url(#vessel-clip)"><path d="M45 76 Q62 71 82 76 T128 76 V135 H45Z" fill="url(#vessel-liquid)"/><path d="M45 76 Q62 71 82 76 T128 76" fill="none" stroke="#62d9cb" strokeOpacity=".65" strokeWidth="1.2"/><circle className="vessel-bubble bubble-one" cx="69" cy="102" r="2" fill="#83e8db" opacity=".7"/><circle className="vessel-bubble bubble-two" cx="101" cy="91" r="1.6" fill="#83e8db" opacity=".6"/></g>
+    <path d="M64 9 V86 M86 4 V94 M108 12 V83" stroke="#788996" strokeWidth="2"/><path d="M62 83 Q64 90 67 83 M84 90 Q86 97 89 90 M106 79 Q108 86 111 79" fill="none" stroke="#62d9cb" strokeWidth="2"/><path d="M59 8 H69 M81 3 H91 M103 11 H113" stroke="#8295a1" strokeWidth="2"/>
+    <text x="63" y="142" fill="#80909c" fontSize="7">pH</text><text x="84" y="142" fill="#80909c" fontSize="7">EC</text><text x="104" y="142" fill="#80909c" fontSize="7">T</text>
+  </svg><div><b>MEASUREMENT VESSEL</b><span>Illustrative arrangement · liquid surface is not measured</span></div></div>;
+}

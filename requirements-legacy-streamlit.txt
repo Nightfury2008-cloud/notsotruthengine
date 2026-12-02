@@ -1,0 +1,4 @@
+-r requirements.txt
+streamlit>=1.33
+streamlit-autorefresh>=1.0.1
+plotly>=5.18
